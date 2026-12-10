@@ -1,7 +1,6 @@
 ---
 name: wild-design
-description: Design a new interface (a page, screen, landing, app view or visual world) from a random word seed, then deepen it with an independent design critic and finish it with the impeccable skill. Use for every request to design or create something new, so the result does not land on the model's most predictable choices. SKIP when the user wants an existing design audited, critiqued or polished.
-when_to_use: On requests like "diseña", "hazme un diseño", "design a landing page", "create a new screen", "mock up", "give it a new look".
+description: Designs a new interface from a random word seed, refines it with a design critic and finishes it with the impeccable skill.
 argument-hint: <what to design>
 ---
 

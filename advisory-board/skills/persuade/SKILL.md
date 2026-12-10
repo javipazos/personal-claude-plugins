@@ -1,6 +1,6 @@
 ---
 name: persuade
-description: Use when the user is deliberately crafting or reviewing persuasive CONTENT — the narrative/copy of a landing page, the argument of a proposal or pitch deck, the opening of a sales email, or the framing of a difficult conversation. TRIGGER on "this pitch/proposal/landing copy", "convince [named audience]", "frame this message", "review my persuasion", or explicit /persuade invocation. SKIP when the user is designing UI layout/components, writing a back-and-forth negotiation message, writing technical docs or commit messages, or any task where the goal is clarity rather than moving a specific audience to a specific action.
+description: Advisory board review of persuasive content: a pitch, a proposal, landing copy or a difficult message.
 ---
 
 # Persuade — Frameworks for Creation and Influence

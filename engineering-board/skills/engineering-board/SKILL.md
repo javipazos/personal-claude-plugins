@@ -1,6 +1,6 @@
 ---
 name: engineering-board
-description: Use when the user wants several senior engineering viewpoints on a design, a plan, an architecture or an engineering decision. Kent Beck, Martin Fowler, Robert C. Martin and Dave Farley each speak in their own voice from their own principles, and their disagreements stay visible. TRIGGER when the user asks what Beck, Fowler, Martin (Uncle Bob) or Farley would say or think about something, asks for an engineering review of a design or plan from several viewpoints, or names the board in any form: "engineering board", "technical board", "tech board", "software engineers", "the engineers", "board de ingeniería", "board técnico", "consejo técnico", "los ingenieros", "los software engineers", "qué dirían Beck y Fowler" or "qué diría Uncle Bob". SKIP when the user wants a diff or pull request reviewed line by line (that is a code reviewer's job), wants a bug found or fixed, or asks a product, career, team or people question.
+description: Kent Beck, Martin Fowler, Robert C. Martin and Dave Farley review a design, a plan or an engineering decision, each in their own voice.
 ---
 
 # Engineering Board
